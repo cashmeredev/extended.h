@@ -1,7 +1,3 @@
-# -*- mode: snippet -*-
-# name: extended
-# key: extended
-# --
 // extended.h - extended standard library for C.
 //
 // Contains: memory.h, s.h, monocypher, monocypher-ed25519,
