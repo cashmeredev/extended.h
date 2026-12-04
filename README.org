@@ -1,0 +1,37 @@
+#+title:      README
+#+description: extended standard library for C.
+
+* Usage
+
+#+begin_src c
+#define EXTENDED_IMPLEMENTATION
+#include "extended.h"
+#+end_src
+
+* Contains
+** Jinja like templating engine
+
+- =memory.h=
+- =s.h=
+
+
+** monocypher
+
+- =monocypher= 
+- =monocypher-ed25519=
+
+** stc
+
+=stc/cstr.h=
+=stc/csview.h=, 
+
+** httpserver
+
+=httpserver.h=
+
+* References
+
+- [[https://github.com/jeremycw/httpserver.h][httpserver.h]]
+- [[https://github.com/tsoding/skedudle/blob/master/src/tt.c][tt.c (templ like templating engine in c)]]
+- [[https://github.com/stclib/STC][stc]]
+- [[https://monocypher.org/][monocypher]]
